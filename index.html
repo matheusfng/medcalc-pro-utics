@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Primary Meta Tags -->
+    <title>MedCalc Pro - Calculadoras Médicas para UTI</title>
+    <meta name="title" content="MedCalc Pro - Calculadoras Médicas para UTI" />
+    <meta name="description" content="Sistema profissional de calculadoras médicas para Medicina Intensiva. Drogas vasoativas, sedação, eletrólitos, scores e ventilação baseados em evidências científicas." />
+    <meta name="keywords" content="calculadora médica, UTI, terapia intensiva, drogas vasoativas, noradrenalina, dopamina, sedação, scores médicos, APACHE, SOFA, medicina intensiva" />
+    <meta name="author" content="Matheus Fachini Nascimento" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://medcalc-pro.app/" />
+    <meta property="og:title" content="MedCalc Pro - Calculadoras Médicas UTI" />
+    <meta property="og:description" content="Sistema completo de calculadoras médicas para Terapia Intensiva baseado em evidências científicas" />
+    <meta property="og:image" content="/favicon.ico" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="MedCalc Pro" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://medcalc-pro.app/" />
+    <meta property="twitter:title" content="MedCalc Pro - Calculadoras Médicas UTI" />
+    <meta property="twitter:description" content="Sistema completo de calculadoras médicas para Terapia Intensiva baseado em evidências científicas" />
+    <meta property="twitter:image" content="/favicon.ico" />
+
+    <!-- PWA Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MedCalc Pro" />
+    <meta name="application-name" content="MedCalc Pro" />
+    <meta name="msapplication-TileColor" content="#0ea5e9" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/favicon.ico" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..900;1,14..32,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://medcalc-pro.app/" />
+  </head>
+
+  <body>
+    <!-- No JavaScript fallback -->
+    <noscript>
+      <div style="padding: 20px; text-align: center; background: #1e293b; color: #fff; font-family: system-ui;">
+        <h1>MedCalc Pro</h1>
+        <p>Este aplicativo requer JavaScript para funcionar. Por favor, habilite o JavaScript no seu navegador.</p>
+      </div>
+    </noscript>
+
+    <div id="root"></div>
+
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('MedCalc Pro SW registered:', registration.scope);
+
+              // Check for updates
+              registration.addEventListener('updatefound', () => {
+                const newWorker = registration.installing;
+                newWorker.addEventListener('statechange', () => {
+                  if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    console.log('MedCalc Pro: New version available');
+                  }
+                });
+              });
+            })
+            .catch((error) => {
+              console.log('MedCalc Pro SW registration failed:', error);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

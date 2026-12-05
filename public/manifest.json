@@ -1,0 +1,58 @@
+{
+  "name": "MedCalc Pro - Calculadoras Médicas UTI",
+  "short_name": "MedCalc Pro",
+  "description": "Calculadoras médicas profissionais para Medicina Intensiva - Drogas vasoativas, sedação, eletrólitos, scores e ventilação baseados em evidências",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity", "utilities"],
+  "lang": "pt-BR",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Scores & Escalas",
+      "short_name": "Scores",
+      "description": "Acesse rapidamente os scores médicos",
+      "url": "/?section=scores",
+      "icons": [{ "src": "/favicon.ico", "sizes": "96x96" }]
+    },
+    {
+      "name": "Drogas Vasoativas",
+      "short_name": "Vasoativas",
+      "description": "Calculadoras de drogas vasoativas",
+      "url": "/?section=vasoactive",
+      "icons": [{ "src": "/favicon.ico", "sizes": "96x96" }]
+    },
+    {
+      "name": "Emergência",
+      "short_name": "Emergência",
+      "description": "Protocolos de emergência",
+      "url": "/?section=emergency",
+      "icons": [{ "src": "/favicon.ico", "sizes": "96x96" }]
+    }
+  ],
+  "related_applications": [],
+  "screenshots": []
+}

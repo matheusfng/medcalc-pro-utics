@@ -1,0 +1,541 @@
+{
+  "lastUpdated": "2024-12-26",
+  "sections": [
+    {
+      "id": "home",
+      "name": "Início",
+      "icon": "🏠",
+      "description": "Navegação principal das calculadoras médicas",
+      "lastUpdated": "2024-12-26",
+      "calculators": []
+    },
+    {
+      "id": "vasoactive",
+      "name": "Drogas Vasoativas",
+      "icon": "💊",
+      "description": "Calculadoras para drogas vasoativas",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "norepinephrine_simple",
+          "name": "Noradrenalina Simples",
+          "icon": "🔴",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["noradrenalina", "vasopressor", "choque", "sepse"],
+          "presentation": "4mg/4mL",
+          "doseRange": { "min": 0.01, "max": 3.3, "step": 0.01, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "4 mL + 96 mL SG 5% (40 mcg/mL)", "drug": 1, "diluent": 96, "concentration": 0.04 },
+          "therapeutic": "0.1-0.5 mcg/kg/min",
+          "warning": "Atenção: Monitorar PA e perfusão periférica"
+        },
+        {
+          "id": "norepinephrine_concentrated",
+          "name": "Noradrenalina Concentrada",
+          "icon": "🔴",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["noradrenalina", "vasopressor", "choque", "sepse", "concentrada"],
+          "presentation": "4mg/4mL",
+          "doseRange": { "min": 0.01, "max": 3.3, "step": 0.01, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "20 mL + 80 mL SG 5% (200 mcg/mL)", "drug": 5, "diluent": 80, "concentration": 0.2 },
+          "therapeutic": "0.1-0.5 mcg/kg/min",
+          "warning": "Atenção: Monitorar PA e perfusão periférica"
+        },
+        {
+          "id": "epinephrine",
+          "name": "Adrenalina",
+          "icon": "🟠",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["adrenalina", "epinefrina", "vasopressor", "choque"],
+          "presentation": "1mg/mL",
+          "doseRange": { "min": 0.1, "max": 2, "step": 0.1, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "10 mL + 90 mL SF 0,9% (100 mcg/mL)", "drug": 10, "diluent": 90, "concentration": 0.1 },
+          "therapeutic": "0.1-1.0 mcg/kg/min",
+          "warning": "Monitorar arritmias e isquemia"
+        },
+        {
+          "id": "vasopressin",
+          "name": "Vasopressina",
+          "icon": "🟣",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["vasopressina", "choque", "vasoplegico"],
+          "presentation": "20UI/mL",
+          "doseRange": { "min": 0.01, "max": 0.04, "step": 0.001, "unit": "UI/min" },
+          "doseUnit": "UI/min",
+          "fixedDose": true,
+          "standardDilution": { "name": "2 mL + 98 mL SG 5% (0.4 UI/mL)", "drug": 2, "diluent": 98, "concentration": 0.4 },
+          "therapeutic": "0.01-0.03 UI/min",
+          "warning": "Não exceder 0.04 UI/min"
+        },
+        {
+          "id": "dobutamine",
+          "name": "Dobutamina",
+          "icon": "💗",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["dobutamina", "inotropico", "icc"],
+          "presentation": "250mg/20mL",
+          "doseRange": { "min": 2, "max": 20, "step": 0.5, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "60 mL + 190 mL SF 0,9% (3000 mcg/mL)", "drug": 3, "diluent": 190, "concentration": 3.0 },
+          "therapeutic": "5-15 mcg/kg/min",
+          "warning": "Pode causar arritmias"
+        },
+        {
+          "id": "milrinone",
+          "name": "Milrinona",
+          "icon": "🟨",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["milrinona", "inotropico", "icc"],
+          "presentation": "1mg/mL",
+          "doseRange": { "min": 0.375, "max": 0.75, "step": 0.125, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "20 mL + 80 mL SG 5%, BI (200 mcg/mL)", "drug": 20, "diluent": 80, "concentration": 0.2 },
+          "therapeutic": "0.375-0.75 mcg/kg/min",
+          "warning": "Proteger da luz"
+        },
+        {
+          "id": "levosimendan",
+          "name": "Levosimendana",
+          "icon": "🟢",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["levosimendana", "inotropico", "sensibilizador"],
+          "presentation": "2.5mg/mL",
+          "doseRange": { "min": 0.05, "max": 0.2, "step": 0.05, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "5 mL + 495 mL SG 5%, BI (25 mcg/mL)", "drug": 2, "diluent": 495, "concentration": 0.025 },
+          "therapeutic": "0.05-0.2 mcg/kg/min",
+          "warning": "Proteger da luz"
+        },
+        {
+          "id": "dopamine_dopa",
+          "name": "Dopamina (Dose Dopa)",
+          "icon": "🟡",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["dopamina", "dopa", "renal"],
+          "presentation": "50mg/10mL",
+          "doseRange": { "min": 1, "max": 5, "step": 0.5, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "50 mL + 200 mL SF 0,9% (1000 mcg/mL)", "drug": 5, "diluent": 200, "concentration": 1.0 },
+          "therapeutic": "1-5 mcg/kg/min",
+          "warning": "Dose dopaminérgica"
+        },
+        {
+          "id": "dopamine_beta",
+          "name": "Dopamina (Dose Beta)",
+          "icon": "🟡",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["dopamina", "beta", "inotropico"],
+          "presentation": "50mg/10mL",
+          "doseRange": { "min": 5, "max": 15, "step": 0.5, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "50 mL + 200 mL SF 0,9% (1000 mcg/mL)", "drug": 5, "diluent": 200, "concentration": 1.0 },
+          "therapeutic": "5-15 mcg/kg/min",
+          "warning": "Dose inotrópica"
+        },
+        {
+          "id": "dopamine_alpha",
+          "name": "Dopamina (Dose Alfa)",
+          "icon": "🟡",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["dopamina", "alfa", "vasopressor"],
+          "presentation": "50mg/10mL",
+          "doseRange": { "min": 15, "max": 50, "step": 1, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "100 mL + 150 mL SF 0,9% (2000 mcg/mL)", "drug": 10, "diluent": 150, "concentration": 2.0 },
+          "therapeutic": "15-50 mcg/kg/min",
+          "warning": "Dose vasoconstritora"
+        },
+        {
+          "id": "nitroprusside",
+          "name": "Nitroprussiato de Sódio",
+          "icon": "🔵",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["nitroprussiato", "vasodilatador", "hipertensao"],
+          "presentation": "50mg/2mL",
+          "doseRange": { "min": 0.1, "max": 10, "step": 0.1, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "2 mL + 248 mL SG 5% (200 mcg/mL)", "drug": 1, "diluent": 248, "concentration": 0.2 },
+          "therapeutic": "0.5-8 mcg/kg/min",
+          "warning": "Proteger da luz, cuidado com intoxicação por cianeto"
+        },
+        {
+          "id": "nitroglycerin",
+          "name": "Nitroglicerina",
+          "icon": "🔵",
+          "category": "vasoactive",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["nitroglicerina", "vasodilatador", "isquemia"],
+          "presentation": "5mg/mL",
+          "doseRange": { "min": 5, "max": 100, "step": 5, "unit": "mcg/min" },
+          "doseUnit": "mcg/min",
+          "fixedDose": true,
+          "standardDilution": { "name": "10 mL + 240 mL SF 0,9% (200 mcg/mL)", "drug": 10, "diluent": 240, "concentration": 0.2 },
+          "therapeutic": "10-50 mcg/min",
+          "warning": "Pode causar cefaleia e hipotensão"
+        }
+      ]
+    },
+    {
+      "id": "sedation",
+      "name": "Sedação",
+      "icon": "😴",
+      "description": "Calculadoras para sedativos e analgésicos",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "fentanyl",
+          "name": "Fentanil",
+          "icon": "💉",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["fentanil", "analgesia", "sedacao"],
+          "presentation": "50mcg/mL",
+          "doseRange": { "min": 0.3, "max": 3, "step": 0.1, "unit": "mcg/kg/h" },
+          "doseUnit": "mcg/kg/h",
+          "standardDilution": { "name": "50 mL + 50 mL SF 0,9% (25 mcg/mL)", "drug": 50, "diluent": 50, "concentration": 0.025 },
+          "therapeutic": "0.5-2 mcg/kg/h",
+          "warning": "Monitorar depressão respiratória"
+        },
+        {
+          "id": "midazolam",
+          "name": "Midazolam",
+          "icon": "🟦",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["midazolam", "sedacao", "benzodiazepina"],
+          "presentation": "5mg/mL",
+          "doseRange": { "min": 0.25, "max": 5, "step": 0.25, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "20 mL + 80 mL SF 0,9% (1 mg/mL)", "drug": 20, "diluent": 80, "concentration": 1 },
+          "therapeutic": "1-3 mcg/kg/min",
+          "warning": "Atenção com acúmulo em insuficiência renal"
+        },
+        {
+          "id": "ketamine",
+          "name": "Cetamina",
+          "icon": "⚪",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["cetamina", "analgesia", "dissociativo"],
+          "presentation": "50mg/mL",
+          "doseRange": { "min": 0.5, "max": 1, "step": 0.1, "unit": "mg/kg/h" },
+          "doseUnit": "mg/kg/h",
+          "standardDilution": { "name": "10 mL + 240 mL SF 0,9% (2 mg/mL)", "drug": 10, "diluent": 240, "concentration": 2 },
+          "therapeutic": "0.5-1 mg/kg/h",
+          "warning": "Pode aumentar PIC e causar alucinações"
+        },
+        {
+          "id": "dexmedetomidine",
+          "name": "Dexmedetomidina",
+          "icon": "🟪",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["dexmedetomidina", "sedacao", "alfa2"],
+          "presentation": "100mcg/mL",
+          "doseRange": { "min": 0.2, "max": 1.5, "step": 0.1, "unit": "mcg/kg/h" },
+          "doseUnit": "mcg/kg/h",
+          "standardDilution": { "name": "2 mL + 48 mL SF 0,9% (4 mcg/mL)", "drug": 2, "diluent": 48, "concentration": 0.004 },
+          "therapeutic": "0.2-1.5 mcg/kg/h",
+          "warning": "Pode causar bradicardia e hipotensão"
+        },
+        {
+          "id": "propofol_1",
+          "name": "Propofol 1%",
+          "icon": "⚪",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["propofol", "sedacao", "hipnotico"],
+          "presentation": "10mg/mL",
+          "doseRange": { "min": 0.5, "max": 5, "step": 0.1, "unit": "mg/kg/h" },
+          "doseUnit": "mg/kg/h",
+          "standardDilution": { "name": "Propofol 1% EV (10 mg/mL)", "drug": 1, "diluent": 0, "concentration": 10 },
+          "therapeutic": "0.5-5 mg/kg/h",
+          "warning": "Monitorar síndrome de infusão do propofol"
+        },
+        {
+          "id": "propofol_2",
+          "name": "Propofol 2%",
+          "icon": "⚪",
+          "category": "sedation",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: Falcão L F R, MACEDO G L. Farmacologia Aplicada em Medicina Intensiva",
+          "keywords": ["propofol", "sedacao", "hipnotico"],
+          "presentation": "20mg/mL",
+          "doseRange": { "min": 0.5, "max": 5, "step": 0.1, "unit": "mg/kg/h" },
+          "doseUnit": "mg/kg/h",
+          "standardDilution": { "name": "Propofol 2% EV (20 mg/mL)", "drug": 1, "diluent": 0, "concentration": 20 },
+          "therapeutic": "0.5-5 mg/kg/h",
+          "warning": "Monitorar síndrome de infusão do propofol"
+        }
+      ]
+    },
+    {
+      "id": "neuromuscular",
+      "name": "Bloqueio Neuromuscular",
+      "icon": "🦴",
+      "description": "Calculadoras para bloqueadores neuromusculares",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "atracurium",
+          "name": "Atracúrio",
+          "icon": "🟫",
+          "category": "neuromuscular",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["atracurio", "bloqueio", "neuromuscular"],
+          "presentation": "10mg/mL",
+          "doseRange": { "min": 5, "max": 10, "step": 1, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "10 mL + 90 mL (SF 0,9% ou SG 5%), BI (1 mg/mL)", "drug": 10, "diluent": 90, "concentration": 1 },
+          "therapeutic": "5-10 mcg/kg/min",
+          "warning": "Proteger da luz"
+        },
+        {
+          "id": "cisatracurium",
+          "name": "Cisatracúrio",
+          "icon": "🟫",
+          "category": "neuromuscular",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["cisatracurio", "bloqueio", "neuromuscular"],
+          "presentation": "2mg/mL",
+          "doseRange": { "min": 1, "max": 3, "step": 0.5, "unit": "mcg/kg/min" },
+          "doseUnit": "mcg/kg/min",
+          "standardDilution": { "name": "50 mL + 50 mL SF 0,9%, BI (1 mg/mL)", "drug": 50, "diluent": 50, "concentration": 1 },
+          "therapeutic": "1-3 mcg/kg/min",
+          "warning": "Proteger da luz"
+        },
+        {
+          "id": "rocuronium",
+          "name": "Rocurônio",
+          "icon": "🟫",
+          "category": "neuromuscular",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["rocuronio", "bloqueio", "neuromuscular"],
+          "presentation": "10mg/mL",
+          "doseRange": { "min": 0.3, "max": 0.6, "step": 0.1, "unit": "mg/kg/h" },
+          "doseUnit": "mg/kg/h",
+          "standardDilution": { "name": "10 mL + 90 mL SF 0,9%, BI (1 mg/mL)", "drug": 10, "diluent": 90, "concentration": 1 },
+          "therapeutic": "0.3-0.6 mg/kg/h",
+          "warning": "Proteger da luz"
+        },
+        {
+          "id": "pancuronium",
+          "name": "Pancurônio",
+          "icon": "🟫",
+          "category": "neuromuscular",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["pancuronio", "bloqueio", "neuromuscular"],
+          "presentation": "2mg/mL",
+          "doseRange": { "min": 0.02, "max": 0.07, "step": 0.01, "unit": "mg/kg/h" },
+          "doseUnit": "mg/kg/h",
+          "standardDilution": { "name": "20 mL + 80 mL SF 0,9%, BI (0.4 mg/mL)", "drug": 20, "diluent": 80, "concentration": 0.4 },
+          "therapeutic": "0.02-0.07 mg/kg/h",
+          "warning": "Proteger da luz"
+        }
+      ]
+    },
+    {
+      "id": "scores",
+      "name": "Escores e Pontuações",
+      "icon": "📊",
+      "description": "Calculadoras para escores médicos",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "news_score",
+          "name": "NEWS Score",
+          "icon": "⚠️",
+          "category": "scores",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: NEWS Score Guidelines",
+          "keywords": ["news", "score", "deterioracao", "clinica"],
+          "formula": "Soma dos pontos de cada parâmetro",
+          "parameters": [
+            {
+              "name": "consciousness",
+              "label": "Nível de Consciência",
+              "options": [
+                { "value": 0, "label": "Alerta" },
+                { "value": 3, "label": "Responde a estímulo verbal" },
+                { "value": 3, "label": "Responde a estímulo doloroso" },
+                { "value": 3, "label": "Não responde" }
+              ]
+            },
+            {
+              "name": "oxygen",
+              "label": "Usando O2 Suplementar",
+              "options": [
+                { "value": 0, "label": "Não" },
+                { "value": 2, "label": "Sim" }
+              ]
+            },
+            {
+              "name": "saturation",
+              "label": "Saturação de O2 (%)",
+              "options": [
+                { "value": 3, "label": "≤ 91" },
+                { "value": 2, "label": "92 - 93" },
+                { "value": 1, "label": "94 - 95" },
+                { "value": 0, "label": "≥ 96" }
+              ]
+            },
+            {
+              "name": "respiratory_rate",
+              "label": "Frequência Respiratória (irpm)",
+              "options": [
+                { "value": 3, "label": "≤ 8" },
+                { "value": 1, "label": "9 - 11" },
+                { "value": 0, "label": "12 - 20" },
+                { "value": 2, "label": "21 - 24" },
+                { "value": 3, "label": "≥ 25" }
+              ]
+            },
+            {
+              "name": "heart_rate",
+              "label": "Frequência Cardíaca (bpm)",
+              "options": [
+                { "value": 3, "label": "≤ 40" },
+                { "value": 1, "label": "41 - 50" },
+                { "value": 0, "label": "51 - 90" },
+                { "value": 1, "label": "91 - 110" },
+                { "value": 2, "label": "111 - 130" },
+                { "value": 3, "label": "≥ 131" }
+              ]
+            },
+            {
+              "name": "systolic_bp",
+              "label": "Pressão Sistólica (mmHg)",
+              "options": [
+                { "value": 3, "label": "≤ 90" },
+                { "value": 2, "label": "91 - 100" },
+                { "value": 1, "label": "101 - 110" },
+                { "value": 0, "label": "111 - 219" },
+                { "value": 3, "label": "≥ 220" }
+              ]
+            },
+            {
+              "name": "temperature",
+              "label": "Temperatura (°C)",
+              "options": [
+                { "value": 3, "label": "≤ 35" },
+                { "value": 1, "label": "35,1 - 36" },
+                { "value": 0, "label": "36,1 - 38" },
+                { "value": 1, "label": "38,1 - 39" },
+                { "value": 2, "label": "≥ 39,1" }
+              ]
+            }
+          ],
+          "interpretation": [
+            { "range": "0-4", "risk": "BAIXO", "action": "Avaliação por enfermagem competente" },
+            { "range": "5-6", "risk": "MÉDIO", "action": "Avaliação médica urgente" },
+            { "range": "≥7", "risk": "ALTO", "action": "Avaliação médica emergencial" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrolytes",
+      "name": "Eletrólitos",
+      "icon": "⚡",
+      "description": "Calculadoras para distúrbios eletrolíticos",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "hyponatremia",
+          "name": "Hiponatremia",
+          "icon": "🧂",
+          "category": "electrolytes",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["hiponatremia", "sodio", "nacl"],
+          "formula": "Cálculo de NaCl 3% para correção",
+          "safeCorrection": 8,
+          "maxCorrection": 12,
+          "naclConcentration": 3
+        },
+        {
+          "id": "hypernatremia",
+          "name": "Hipernatremia",
+          "icon": "🧂",
+          "category": "electrolytes",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["hipernatremia", "sodio", "agua"],
+          "formula": "Cálculo de déficit de água livre",
+          "safeCorrection": 8,
+          "maxCorrection": 12,
+          "fluidOptions": [
+            { "name": "Água Livre", "concentration": 0 },
+            { "name": "Soro Glicosado 5%", "concentration": 0 },
+            { "name": "Solução Salina 0,45%", "concentration": 77 },
+            { "name": "Solução Salina 0,225%", "concentration": 38.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "name": "Emergência",
+      "icon": "🚨",
+      "description": "Calculadoras para situações de emergência",
+      "lastUpdated": "2024-12-26",
+      "calculators": [
+        {
+          "id": "heparin",
+          "name": "Heparinização Venosa",
+          "icon": "💉",
+          "category": "emergency",
+          "lastUpdated": "2024-12-26",
+          "reference": "Ref: AMIM Care",
+          "keywords": ["heparina", "anticoagulacao", "ttpa"],
+          "presentation": "5000U/mL",
+          "bolusFormula": "80 U/kg",
+          "infusionFormula": "12 U/kg/h",
+          "standardDilution": { "name": "5 mL + 245 mL SF 0,9%, BI (100 U/mL)", "drug": 5, "diluent": 245, "concentration": 100 },
+          "adjustmentTable": [
+            { "ttpa": "< 35", "bolus": "80 U/kg", "interruption": "Não", "infusion": "↑ 4 U/kg/h" },
+            { "ttpa": "35-45", "bolus": "40 U/kg", "interruption": "Não", "infusion": "↑ 3 U/kg/h" },
+            { "ttpa": "46-60", "bolus": "40 U/kg", "interruption": "Não", "infusion": "↑ 2 U/kg/h" },
+            { "ttpa": "61-85", "bolus": "Não", "interruption": "Não", "infusion": "manter" },
+            { "ttpa": "86-110", "bolus": "Não", "interruption": "Não", "infusion": "↓ 2 U/kg/h" },
+            { "ttpa": "> 110", "bolus": "Não", "interruption": "60 min", "infusion": "↓ 4 U/kg/h" }
+          ]
+        }
+      ]
+    }
+  ]
+}
